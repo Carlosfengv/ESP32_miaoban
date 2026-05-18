@@ -1,0 +1,23 @@
+dependencies:
+  espressif/brookesia_agent_coze:
+    version: '*'
+  espressif/brookesia_agent_openai:
+    version: '*'
+  espressif/brookesia_agent_xiaozhi:
+    version: '*'
+  espressif/brookesia_expression_emote:
+    version: '*'
+  espressif/brookesia_hal_adaptor:
+    version: '*'
+  espressif/brookesia_hal_boards:
+    version: '*'
+  espressif/brookesia_service_audio:
+    version: '*'
+  espressif/brookesia_service_nvs:
+    version: '*'
+  espressif/brookesia_service_sntp:
+    version: '*'
+  espressif/brookesia_service_wifi:
+    version: '*'
+  espressif/esp_lvgl_adapter:
+    version: 0.4.*

@@ -1,0 +1,35 @@
+# ESP-IDF build output
+/build/
+/build*/
+sdkconfig.old
+
+# ESP-IDF managed dependencies are restored from dependencies.lock.
+# Local edits to selected managed components are stored under patches/.
+/managed_components/
+
+# Local/private configuration
+private_key.pem
+*.pem
+*.key
+*.crt
+.env
+.env.*
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Python/cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Flash/log artifacts
+*.log
+*.elf
+*.map
+*.bin
+!patches/**/*.bin

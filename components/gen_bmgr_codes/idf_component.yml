@@ -1,0 +1,5 @@
+dependencies:
+  espressif/esp_lcd_co5300: ^2
+  brookesia_hal_custom:
+    override_path: /Users/carlos/Documents/Codex/2026-05-18/https-esp-claw-com-en-flash/chatbot/boards/waveshare/esp32_s3_touch_amoled_1_75/components/brookesia_hal_custom
+  waveshare/esp_lcd_touch_cst9217: ^1
